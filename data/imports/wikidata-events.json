@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-11-28T14:15:42.827Z",
+  "importedAt": "2026-11-29T14:19:40.252Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -2477,6 +2477,19 @@
       "location": null
     },
     {
+      "id": "wikidata:Q3173195",
+      "wikidataId": "Q3173195",
+      "name": "Declaration of Independence",
+      "year": 1817,
+      "description": "painting by John Trumbull in the U.S. Capitol",
+      "typeIds": [
+        "Q3305213"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q3173195",
+      "reviewStatus": "unreviewed",
+      "location": null
+    },
+    {
       "id": "wikidata:Q3630511",
       "wikidataId": "Q3630511",
       "name": "Battle of Koregaon",
@@ -3501,19 +3514,6 @@
         "Q178561"
       ],
       "source": "https://www.wikidata.org/wiki/Q2237713",
-      "reviewStatus": "unreviewed",
-      "location": null
-    },
-    {
-      "id": "wikidata:Q3173195",
-      "wikidataId": "Q3173195",
-      "name": "Declaration of Independence",
-      "year": 1900,
-      "description": "painting by John Trumbull in the U.S. Capitol",
-      "typeIds": [
-        "Q3305213"
-      ],
-      "source": "https://www.wikidata.org/wiki/Q3173195",
       "reviewStatus": "unreviewed",
       "location": null
     },
