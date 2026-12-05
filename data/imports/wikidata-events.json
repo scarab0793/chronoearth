@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-04T06:00:33.068Z",
+  "importedAt": "2026-12-05T14:26:42.098Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -5680,7 +5680,8 @@
       "typeIds": [
         "Q220187",
         "Q3193890",
-        "Q5683226"
+        "Q5683226",
+        "Q574376"
       ],
       "source": "https://www.wikidata.org/wiki/Q4735638",
       "reviewStatus": "unreviewed",
