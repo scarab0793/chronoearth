@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-06T14:27:36.575Z",
+  "importedAt": "2026-12-07T17:05:31.621Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -5150,10 +5150,10 @@
       "wikidataId": "Q8740",
       "name": "Vietnam War",
       "year": 1975,
-      "description": "armed conflict in Vietnam, Laos, and Cambodia between North Vietnam and South Vietnam, from 1955 to 1975",
+      "description": "armed conflict in Vietnam, Laos and Cambodia, from 1955 to 1975",
       "typeIds": [
         "Q864113",
-        "Q8465"
+        "Q1348131"
       ],
       "source": "https://www.wikidata.org/wiki/Q8740",
       "reviewStatus": "unreviewed",
@@ -5546,6 +5546,20 @@
         "Q653928"
       ],
       "source": "https://www.wikidata.org/wiki/Q4780280",
+      "reviewStatus": "unreviewed",
+      "location": null
+    },
+    {
+      "id": "wikidata:Q708847",
+      "wikidataId": "Q708847",
+      "name": "Korean War Veterans Memorial",
+      "year": 1995,
+      "description": "national memorial in Washington, D.C., United States",
+      "typeIds": [
+        "Q1967454",
+        "Q35989030"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q708847",
       "reviewStatus": "unreviewed",
       "location": null
     },
