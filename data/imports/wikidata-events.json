@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-07T17:05:31.621Z",
+  "importedAt": "2026-12-08T16:48:20.284Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -1214,7 +1214,7 @@
       "wikidataId": "Q593267",
       "name": "Fall of Tenochtitlan",
       "year": 1521,
-      "description": "investment, capture and fall of Tenochtitlan by the Spanish Empire",
+      "description": "capture and fall of Tenochtitlan by the Spanish Empire",
       "typeIds": [
         "Q188055"
       ],
