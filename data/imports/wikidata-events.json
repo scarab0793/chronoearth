@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-16T01:16:50.469Z",
+  "importedAt": "2026-12-16T16:01:20.943Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -3679,7 +3679,7 @@
     {
       "id": "wikidata:Q2577588",
       "wikidataId": "Q2577588",
-      "name": "sinking of the RMS Titanic",
+      "name": "Sinking of the Titanic",
       "year": 1912,
       "description": "maritime disaster in the North Atlantic Ocean on the night of 14–15 April 1912",
       "typeIds": [
