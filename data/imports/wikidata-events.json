@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-16T16:01:20.943Z",
+  "importedAt": "2026-12-17T11:44:19.668Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -5006,7 +5006,9 @@
       "name": "Tet Offensive attack on Joint General Staff Compound",
       "year": 1968,
       "description": "Part of the Vietnam War (1968)",
-      "typeIds": [],
+      "typeIds": [
+        "Q178561"
+      ],
       "source": "https://www.wikidata.org/wiki/Q55634980",
       "reviewStatus": "unreviewed",
       "location": null
