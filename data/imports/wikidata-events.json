@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-24T12:32:14.537Z",
+  "importedAt": "2026-12-25T12:17:56.269Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -3389,7 +3389,7 @@
       "wikidataId": "Q1137302",
       "name": "Battle of Omdurman",
       "year": 1898,
-      "description": "battle between the Mahdists and Anglo-Sudanse in 1898.",
+      "description": "battle between the Mahdists and Anglo-Sudanese in 1898",
       "typeIds": [
         "Q178561"
       ],
