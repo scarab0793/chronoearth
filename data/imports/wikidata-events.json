@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-25T12:17:56.269Z",
+  "importedAt": "2026-12-26T11:44:23.313Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
