@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Wikidata MediaWiki API",
-  "importedAt": "2026-12-27T11:50:30.693Z",
+  "importedAt": "2026-12-28T14:24:11.573Z",
   "reviewStatus": "unreviewed",
   "note": "Candidate event catalogue; each item needs historical type and date review.",
   "events": [
@@ -1240,7 +1240,7 @@
       "wikidataId": "Q207576",
       "name": "First Turkish Siege of Vienna",
       "year": 1529,
-      "description": "First attempt by the Ottoman Empire to capture the city of Vienna, Austria",
+      "description": "first attempt by the Ottoman Empire to capture the city of Vienna, Austria",
       "typeIds": [
         "Q188055"
       ],
